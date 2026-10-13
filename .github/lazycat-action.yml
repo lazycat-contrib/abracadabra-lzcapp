@@ -1,0 +1,29 @@
+version: 1
+
+project:
+  root: .
+  build_config: lzc-build.yml
+  package_file: package.yml
+  output: dist/abracadabra.lpk
+  target_arch: amd64
+
+# 版本来自本仓库 package.yml（静态站无镜像、无镜像版本源）；build.sh 按版本号
+# 下载上游 release 的 fastdeploy 包并解压为站点内容。
+update:
+  strategy: publish
+  allow_downgrade: false
+  version_source:
+    type: git
+
+build:
+  run_buildscript: true
+
+stores:
+  official:
+    # 仅发布喵喵（私有）商店
+    enabled: false
+  private:
+    enabled: true
+    skip_if_version_exists: true
+    name: Abracadabra
+    summary: "文言文风格文本加密工具（静态站，纯浏览器本地运行）"

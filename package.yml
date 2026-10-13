@@ -1,0 +1,19 @@
+package: cloud.lazycat.app.abracadabra
+version: 3.5.5
+name: Abracadabra
+description: "Abracadabra: an open-source text encryption tool that turns your private data into classical Chinese prose"
+min_os_version: "1.5.0"
+homepage: https://github.com/SheepChef/Abracadabra
+author: SheepChef
+# 上游采用 AIPL-1.2 许可（见 LICENSE.md）；本仓库仅为打包
+license: AIPL-1.2
+locales:
+  zh:
+    name: "魔曰 Abracadabra"
+    description: "开源文言文风格文本加密工具：把隐私信息变成古典风雅的文言诗篇，支持高级加密、灵活分段与多种语言，全程在浏览器本地完成"
+  zh_CN:
+    name: "魔曰 Abracadabra"
+    description: "开源文言文风格文本加密工具：把隐私信息变成古典风雅的文言诗篇，支持高级加密、灵活分段与多种语言，全程在浏览器本地完成"
+  en:
+    name: "Abracadabra"
+    description: "An open-source text encryption tool that turns private data into classical Chinese prose; everything runs locally in your browser"
