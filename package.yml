@@ -1,5 +1,5 @@
 package: cloud.lazycat.app.abracadabra
-version: 3.8.0
+version: 3.8.2
 name: Abracadabra
 description: "Abracadabra: an open-source text encryption tool that turns your private data into classical Chinese prose"
 min_os_version: "1.5.0"
